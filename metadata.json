@@ -1,0 +1,5 @@
+{
+  "name": "Simulador PLC Semáforo",
+  "description": "Simulación interactiva de lógica Ladder para un semáforo de dos tiempos con panel de control e indicadores de E/S.",
+  "requestFramePermissions": []
+}
